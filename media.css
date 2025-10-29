@@ -1,0 +1,123 @@
+@media (max-width:640px) {
+  .container {
+    width: 100%;
+    padding: 0 23px;
+  }
+
+  nav {
+    padding-top: 16px;
+    gap: 120px;
+  }
+
+  .nav-list,
+  .nav-link {
+    display: none;
+  }
+
+  .contact-btn {
+    display: flex;
+  }
+
+  .hero-wrapper {
+    flex-direction: column-reverse;
+    padding-top: 16px;
+    padding-left: 23px;
+    padding-right: 23px;
+    margin-bottom: 71px;
+  }
+
+
+  .hero-img img {
+    width: 100%;
+    margin-top: 34px;
+  }
+
+  .hero-btn {
+    width: 100%;
+    justify-content: space-evenly;
+    margin-bottom: 32px;
+  }
+
+  .company-wrapper {
+    padding: 47px 49px 0 30px;
+  }
+
+  .company-img {
+    flex-wrap: wrap;
+    gap: 80px;
+  }
+
+  .line {
+    width: 100%;
+  }
+
+  /* About style  */
+  .about {
+    margin-bottom: 94px;
+  }
+
+  .about-wrapper {
+    flex-direction: column;
+    gap: 16px;
+    margin-bottom: 112px;
+  }
+
+  .about-img img {
+    width: 100%;
+  }
+
+  .about-info h3 {
+    padding-top: 29px;
+  }
+
+  .about-info p,
+  .work-ridth p {
+    padding-top: 18px;
+  }
+
+  .about-stats {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .stat1 {
+    border-top-left-radius: 6px;
+    border-top-right-radius: 6px;
+  }
+
+  .stat3 {
+    border-bottom-right-radius: 6px;
+    border-bottom-left-radius: 6px;
+
+  }
+
+  /* How we work Section Style  */
+  .work {
+    margin-bottom: 63px;
+  }
+
+  .work-top {
+    flex-direction: column;
+    gap: 72px;
+    margin-bottom: 71px;
+  }
+
+  /* Vedio Style  */
+  .vedio {
+    margin-bottom: 81px;
+  }
+  .vedio-wrapper {
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  /* Features Section Style  */
+  .features-wrapper{
+    flex-direction: column-reverse;
+  }
+
+  .features-img {
+    width: 100%;
+  }
+
+}
